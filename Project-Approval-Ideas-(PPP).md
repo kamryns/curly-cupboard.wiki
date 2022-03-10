@@ -22,5 +22,5 @@ Potential features:
 * Saved books - Wattpad, can write your stories
 * Timer/play cozy music
 * Book reviews/comments (banana fruit rating system)
-* Word games --> Wordle, Banangrams, Word Soup, Crosswords
+* Word games --> Wordle, Bananagrams, Word Soup, Crosswords
 
