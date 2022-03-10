@@ -1,4 +1,4 @@
-Website Title: Jungle Books  (a BARKS Creation) --> "
+Website Title: Jungle Books  (a BARKS Creation) 
 
 Slogan Ideas:
 * "Curliest Vines and the Coolest books in the Canopy0
