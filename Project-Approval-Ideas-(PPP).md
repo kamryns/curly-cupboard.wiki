@@ -27,8 +27,8 @@ Potential features:
 
 Initial Wireframes
 ![Screen Shot 2022-03-10 at 11 11 35 PM](https://user-images.githubusercontent.com/89223922/157820093-7cfb7f99-2c7b-44db-b211-8694cb34a711.png)
-![Screen Shot 2022-03-10 at 11 11 56 PM](https://user-images.githubusercontent.com/89223922/157820082-567dc9c2-3e71-47df-aea5-74c4cd2d59e7.png)
 ![Screen Shot 2022-03-10 at 11 11 46 PM](https://user-images.githubusercontent.com/89223922/157820069-96bba197-8663-4dd1-9bc2-5267bdda6405.png)
+![Screen Shot 2022-03-10 at 11 11 56 PM](https://user-images.githubusercontent.com/89223922/157820082-567dc9c2-3e71-47df-aea5-74c4cd2d59e7.png)
 
 
 
